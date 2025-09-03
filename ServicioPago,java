@@ -1,0 +1,9 @@
+public class ServicioPago {
+    public void procesarPago(String metodoPago, double monto) {
+        switch (metodoPago.toLowerCase()) {
+            case "tarjeta" -> System.out.println("Procesando pago con tarjeta: $" + monto);
+            case "paypal" -> System.out.println("Procesando pago con PayPal: $" + monto);
+            default -> System.out.println("Método de pago no soportado.");
+        }
+    }
+}
